@@ -4,7 +4,7 @@ This page documents features that are **new or substantially changed** in HamClo
 
 Features are grouped by category. Each entry includes a brief description and, where relevant, the configuration field or UI location.
 
----
+***
 
 ## Platform & Rendering
 
@@ -12,10 +12,10 @@ Features are grouped by category. Each entry includes a brief description and, w
 
 The original HamClock used a custom framebuffer/X11 rendering stack that limited it to Linux. HamClock-Next is built on **SDL2**, which enables:
 
-- **Linux** — framebuffer and native window, including Raspberry Pi (ARM)
-- **macOS** — native window (Apple Silicon)
-- **Windows** — native x64 binary and NSIS installer (`HamClock-Next-Setup.exe`)
-- **Browser** — via WebAssembly (Emscripten), runs in any modern browser with no installation
+*   **Linux** — framebuffer and native window, including Raspberry Pi (ARM)
+*   **macOS** — native window (Apple Silicon)
+*   **Windows** — native x64 binary and NSIS installer (`HamClock-Next-Setup.exe`)
+*   **Browser** — via WebAssembly (Emscripten), runs in any modern browser with no installation
 
 ### Browser / WebAssembly Build
 
@@ -31,7 +31,7 @@ On wide or 4K displays, HamClock-Next renders at the native logical resolution a
 
 Automated builds are produced for: **x86-64**, **ARM64**, **ARMhf**, and **WASM**. An OpenSuSE Tumbleweed **RPM package** is also produced.
 
----
+***
 
 ## Major Architectural Enhancements
 
@@ -39,7 +39,7 @@ Automated builds are produced for: **x86-64**, **ARM64**, **ARMhf**, and **WASM*
 
 HamClock-Next instances can share a common data cache on a local network. One instance acts as the **Master** and proxies API requests for other **Client** instances. This reduces external network traffic and prevents multiple instances from hitting API rate limits. Clients fall back silently to direct fetching if the Hub is unavailable.
 
----
+***
 
 ## Layout
 
@@ -47,9 +47,9 @@ HamClock-Next instances can share a common data cache on a local network. One in
 
 The original HamClock already supported multiple widgets per pane with auto-rotation, enforcing one instance of each widget across all panes. HamClock-Next keeps that model and adds:
 
-- **Manual cycling** — left/right arrow buttons on each pane let you step forward or back through the pane's widget list immediately, without waiting for the auto-rotate timer; advancing manually resets the timer
-- **Configurable rotation interval** — the auto-rotation dwell time is user-settable (default 30 seconds); in the original this was fixed
-- **Sync rotation** — all panes can be configured to advance simultaneously rather than independently (`syncRotation`), creating a coordinated "page turn" effect across the whole dashboard
+*   **Manual cycling** — left/right arrow buttons on each pane let you step forward or back through the pane's widget list immediately, without waiting for the auto-rotate timer; advancing manually resets the timer
+*   **Configurable rotation interval** — the auto-rotation dwell time is user-settable (default 30 seconds); in the original this was fixed
+*   **Sync rotation** — all panes can be configured to advance simultaneously rather than independently (`syncRotation`), creating a coordinated "page turn" effect across the whole dashboard
 
 ### Widget/Map Groups (Presets)
 
@@ -70,7 +70,7 @@ The right column (normally Panes 4 and 5) can be switched to a **full-height sid
 
 Side panel mode is selectable from Setup → Widgets, or by clicking the title bar of the side pane.
 
----
+***
 
 ## New Widgets
 
@@ -87,7 +87,7 @@ The following widgets have **no equivalent** in the original HamClock:
 | **Sys Info**      | System resource display — CPU, memory, network, uptime                                                                                                                                         |
 | **Santa Tracker** | Tracks Santa's position on Christmas Eve — in the original this was a hidden easter egg that auto-activated on the map with no user control; in HamClock-Next it is a proper selectable widget |
 
----
+***
 
 ## Propagation Overlays
 
@@ -105,7 +105,7 @@ HamClock-Next adds several propagation overlays not present in the original:
 
 All overlays are configurable by **band**, **mode**, and **power** (watts).
 
----
+***
 
 ## Weather Overlays
 
@@ -114,40 +114,40 @@ All overlays are configurable by **band**, **mode**, and **power** (watts).
 | **Cloud Cover (GFS)**  | High-fidelity layered cloud system from NOAA GFS model (GRIB2, 0.25° / 1440x721). Blends Low, Middle, and High altitude data with transparency tuning. Features "Seam Stitching" to ensure gap-free viewing at the Date Line antimeridian. |
 | **WX Pressure (WxMb)** | Surface pressure contours from NOAA NOMADS GRIB2 data, rendered with Marching Squares |
 
----
+***
 
 ## Map Enhancements
 
-- **Robinson projection** — an additional map projection option alongside Mercator (equirectangular) and Azimuthal
-- **Single Azimuthal projection** — DE-centered azimuthal equidistant circle; the original HamClock only offered the dual-hemisphere variant
-- **POTA activator map pins** — lime-green pins on the map for active POTA activations (requires On The Air widget in a pane)
-- **ADIF QSO map pins** — plots your logged QSOs from an ADIF file on the map (requires ADIF widget)
-- **Satellite ground track** — the selected satellite's orbital path is drawn as an arc on the map (`showSatTrack`)
-- **Beacon/widget-aware plotting** — beacon markers and Live Spots map pins are only drawn when the corresponding widget is actually in a pane's rotation list
+*   **Robinson projection** — an additional map projection option alongside Mercator (equirectangular) and Azimuthal
+*   **Single Azimuthal projection** — DE-centered azimuthal equidistant circle; the original HamClock only offered the dual-hemisphere variant
+*   **POTA activator map pins** — lime-green pins on the map for active POTA activations (requires On The Air widget in a pane)
+*   **ADIF QSO map pins** — plots your logged QSOs from an ADIF file on the map (requires ADIF widget)
+*   **Satellite ground track** — the selected satellite's orbital path is drawn as an arc on the map (`showSatTrack`)
+*   **Beacon/widget-aware plotting** — beacon markers and Live Spots map pins are only drawn when the corresponding widget is actually in a pane's rotation list
 
----
+***
 
 ## DX Cluster & Live Spots Enhancements
 
-- **DX panel spot selection** — clicking a spot row in the DX Cluster or On The Air panel drives the DX Info panel (callsign, grid, DXCC entity details); mutual exclusion between panels
-- **Inline spot label on map** — when a DX cluster spot is selected, the callsign, frequency, and band are shown inline next to the map bubble (no hover required)
-- **Live Spots in-widget band selection** — the original supported RBN, PSK Reporter, and WSPR as sources, and had band filtering, but both were configured through a separate widget config menu. In HamClock-Next, bands are toggled by clicking them directly in the widget; source selection is also surfaced inline rather than buried in a config dialog
+*   **DX panel spot selection** — clicking a spot row in the DX Cluster or On The Air panel drives the DX Info panel (callsign, grid, DXCC entity details); mutual exclusion between panels
+*   **Inline spot label on map** — when a DX cluster spot is selected, the callsign, frequency, and band are shown inline next to the map bubble (no hover required)
+*   **Live Spots in-widget band selection** — the original supported RBN, PSK Reporter, and WSPR as sources, and had band filtering, but both were configured through a separate widget config menu. In HamClock-Next, bands are toggled by clicking them directly in the widget; source selection is also surfaced inline rather than buried in a config dialog
 
----
+***
 
 ## Presets System
 
 A **★ (star) button** in the Time Panel opens the Presets modal. Save named configuration snapshots and recall them instantly. Each preset captures:
 
-- All six pane widget rotation lists
-- Rotation interval
-- Active propagation and weather overlays
-- Map style, night lights, grid settings
-- Propagation band, mode, and power
+*   All six pane widget rotation lists
+*   Rotation interval
+*   Active propagation and weather overlays
+*   Map style, night lights, grid settings
+*   Propagation band, mode, and power
 
 Presets make it simple to switch between operating contexts (contest, casual DX, morning check, etc.) without manual reconfiguration.
 
----
+***
 
 ## Hardware Integrations
 
@@ -158,38 +158,38 @@ Presets make it simple to switch between operating contexts (contest, casual DX,
 | **GPS**               | Use a GPS receiver for automatic location (lat/lon)                                                        |
 | **BME280 I2C sensor** | Local temperature/humidity/pressure from a connected BME280 sensor (partial — hardware validation pending) |
 
----
+***
 
 ## Audio
 
-- **Countdown chime** — the Countdown widget plays a procedural chime when the timer reaches zero (`SoundManager`)
+*   **Countdown chime** — the Countdown widget plays a procedural chime when the timer reaches zero (`SoundManager`)
 
----
+***
 
 ## Configuration Improvements
 
-- **JSON configuration file** — human-readable, portable, and version-controllable (replaces original binary/EEPROM format)
-- **Automatic migration** — the config loader auto-migrates legacy flat keys from earlier HamClock-Next versions
-- **Brightness schedule** — configure dim and bright times (hour:minute) for automatic display brightness control
-- **Color overrides** — per-element color customization via `colorOverrides` map
-- **RSS ticker** — optional scrolling RSS feed display
-- **CORS proxy** — configurable proxy URL for browser (WASM) builds where direct cross-origin requests are blocked
+*   **JSON configuration file** — human-readable, portable, and version-controllable (replaces original binary/EEPROM format)
+*   **Automatic migration** — the config loader auto-migrates legacy flat keys from earlier HamClock-Next versions
+*   **Brightness schedule** — configure dim and bright times (hour:minute) for automatic display brightness control
+*   **Color overrides** — per-element color customization via `colorOverrides` map
+*   **RSS ticker** — optional scrolling RSS feed display
+*   **CORS proxy** — configurable proxy URL for browser (WASM) builds where direct cross-origin requests are blocked
 
----
+***
 
 ## UI & UX Improvements
 
-- **K key highlight mode** — press K to draw cyan bounding boxes around every interactive region on screen with tooltip labels; press K again to dismiss
-- **Large Kp number overlay** — current Planetary K-index rendered as a large color-coded number over the bar chart in the Aurora Graph widget (storm level colors)
-- **Contest detail popup** — clicking a contest row in the Contests widget opens a detail panel with exchange, rules link, and category summary
-- **On The Air filter chip** — the original On The Air widget showed all POTA and SOTA activations with no way to separate them; HamClock-Next adds a filter chip (All / POTA / SOTA) so you can focus on one program at a time (`ontaFilter` config field)
-- **Scrollable widget list in Setup** — the 45-widget checklist in Setup → Widgets scrolls with mouse wheel and `^`/`v` arrows when it overflows
-- **Greyline DX scroll** — the Greyline DX widget list now scrolls with mouse wheel when more entities are active than fit in the pane
-- **Worker thread pool** — background tasks (propagation engine computation, RSS parsing) run in a thread pool so the UI never blocks
-- **QRZ premium callbook** — in addition to free Callook and HamDB lookups, QRZ.com XML API is supported for subscribers
-- **Aux Clock timezone cycling** — click the Aux Clock widget to cycle through preset timezones (UTC, EST, CST, MST, PST, CET, JST, AEST). The selected timezone persists across restarts. Useful for running a local-time clock alongside a full-pane DX Cluster so meetings are not missed. Can also be set via API: `/set_config?aux_tz_offset=-5&aux_tz_label=EST`
+*   **K key highlight mode** — press K to draw cyan bounding boxes around every interactive region on screen with tooltip labels; press K again to dismiss
+*   **Large Kp number overlay** — current Planetary K-index rendered as a large color-coded number over the bar chart in the Aurora Graph widget (storm level colors)
+*   **Contest detail popup** — clicking a contest row in the Contests widget opens a detail panel with exchange, rules link, and category summary
+*   **On The Air filter chip** — the original On The Air widget showed all POTA and SOTA activations with no way to separate them; HamClock-Next adds a filter chip (All / POTA / SOTA) so you can focus on one program at a time (`ontaFilter` config field)
+*   **Scrollable widget list in Setup** — the 45-widget checklist in Setup → Widgets scrolls with mouse wheel and `^`/`v` arrows when it overflows
+*   **Greyline DX scroll** — the Greyline DX widget list now scrolls with mouse wheel when more entities are active than fit in the pane
+*   **Worker thread pool** — background tasks (propagation engine computation, RSS parsing) run in a thread pool so the UI never blocks
+*   **QRZ premium callbook** — in addition to free Callook and HamDB lookups, QRZ.com XML API is supported for subscribers
+*   **Aux Clock timezone cycling** — click the Aux Clock widget to cycle through preset timezones (UTC, EST, CST, MST, PST, CET, JST, AEST). The selected timezone persists across restarts. Useful for running a local-time clock alongside a full-pane DX Cluster so meetings are not missed. Can also be set via API: `/set_config?aux_tz_offset=-5&aux_tz_label=EST`
 
----
+***
 
 ## What Is Not Yet Implemented
 

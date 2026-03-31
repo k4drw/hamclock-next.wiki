@@ -2,18 +2,18 @@
 
 This page covers building HamClock-Next from source, running it for the first time, and completing initial setup.
 
----
+***
 
 ## Prerequisites
 
 | Platform | Requirements |
 |----------|-------------|
-| Linux (native) | CMake ≥ 3.18, SDL2, SDL2_ttf, SDL2_image, libcurl, gcc/clang |
+| Linux (native) | CMake ≥ 3.18, SDL2, SDL2\_ttf, SDL2\_image, libcurl, gcc/clang |
 | macOS | Same as Linux; use Homebrew for SDL2 packages |
 | Windows (cross-build) | Docker + dockcross/windows-static-x64 |
 | Browser (WASM) | Docker + Emscripten image (via build script) |
 
----
+***
 
 ## Building
 
@@ -46,7 +46,7 @@ Serve the output directory with any HTTP server, then open `live.html`.
 
 Produces `build-win64/hamclock-next.exe` and `build-win64/HamClock-Next-Setup.exe`.
 
----
+***
 
 ## First Launch
 
@@ -63,7 +63,7 @@ Produces `build-win64/hamclock-next.exe` and `build-win64/HamClock-Next-Setup.ex
 # Then open: http://localhost:8080/live.html
 ```
 
----
+***
 
 ## Initial Setup
 
@@ -84,16 +84,16 @@ After confirming, HamClock-Next starts fetching data and displays the main dashb
 
 You can return to setup at any time by clicking the **gear icon** (⚙) in the Time Panel at the top-left.
 
----
+***
 
 ## First-Run Tour
 
 Once the dashboard is running:
 
-1. **Time Panel** (top-left) — shows UTC and local time, DE callsign/grid, sunrise/sunset. Click the gear icon to reopen Setup.
-2. **Six panes** — the dashboard is divided into six rotatable panes, each cycling through one or more widgets.
-3. **Map** — the large center area shows the world map with configurable overlays.
-4. **Click the top strip of any pane** — opens the widget picker so you can choose what that pane displays.
-5. **Press K** — highlights every interactive region on screen with cyan boxes and tooltips.
+1.  **Time Panel** (top-left) — shows UTC and local time, DE callsign/grid, sunrise/sunset. Click the gear icon to reopen Setup.
+2.  **Six panes** — the dashboard is divided into six rotatable panes, each cycling through one or more widgets.
+3.  **Map** — the large center area shows the world map with configurable overlays.
+4.  **Click the top strip of any pane** — opens the widget picker so you can choose what that pane displays.
+5.  **Press K** — highlights every interactive region on screen with cyan boxes and tooltips.
 
-See [Screen Layout](Layout.md) for a detailed annotated diagram.
+See [Screen Layout](Layout) for a detailed annotated diagram.

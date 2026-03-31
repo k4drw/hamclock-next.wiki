@@ -6,28 +6,28 @@ To add a widget to a pane, click the **top strip** of the pane to open the widge
 
 ![Widget selector](images/modal-widget-selector.png)
 
----
+***
 
 ## Map Looks Gallery
 
 <!-- BEGIN MAP LOOKS -->
+
 | | |
 |---|---|
-| ![azimuthal_aurora_midnight](images/map_looks/azimuthal_aurora_midnight.png) | ![azimuthal_clean_amber](images/map_looks/azimuthal_clean_amber.png) |
+| ![azimuthal\_aurora\_midnight](images/map_looks/azimuthal_aurora_midnight.png) | ![azimuthal\_clean\_amber](images/map_looks/azimuthal_clean_amber.png) |
 | | |
 |---|---|
-| ![dual_az_clouds_glass](images/map_looks/dual_az_clouds_glass.png) | ![mercator_drap_wxmb_paper](images/map_looks/mercator_drap_wxmb_paper.png) |
+| ![dual\_az\_clouds\_glass](images/map_looks/dual_az_clouds_glass.png) | ![mercator\_drap\_wxmb\_paper](images/map_looks/mercator_drap_wxmb_paper.png) |
 | | |
 |---|---|
-| ![robinson_clouds_dark](images/map_looks/robinson_clouds_dark.png) | ![robinson_matrix](images/map_looks/robinson_matrix.png) |
+| ![robinson\_clouds\_dark](images/map_looks/robinson_clouds_dark.png) | ![robinson\_matrix](images/map_looks/robinson_matrix.png) |
 | | |
 |---|---|
-| ![robinson_muf_dark](images/map_looks/robinson_muf_dark.png) |  |
+| ![robinson\_muf\_dark](images/map_looks/robinson_muf_dark.png) |  |
 
 <!-- END MAP LOOKS -->
 
-
----
+***
 
 ## Space Weather
 
@@ -49,7 +49,7 @@ To add a widget to a pane, click the **top strip** of the pane to open the widge
 
 ![SDO widget](images/widget-sdo.png)
 
----
+***
 
 ## Propagation
 
@@ -63,7 +63,7 @@ To add a widget to a pane, click the **top strip** of the pane to open the widge
 
 ![Live Spots widget](images/widget-live-spots.png)
 
----
+***
 
 ## DX / Spots
 
@@ -84,7 +84,7 @@ To add a widget to a pane, click the **top strip** of the pane to open the widge
 
 ![On The Air (POTA/SOTA) widget](images/widget-on-the-air.png)
 
----
+***
 
 ## Weather
 
@@ -101,7 +101,7 @@ To add a widget to a pane, click the **top strip** of the pane to open the widge
 
 ![DE Weather widget](images/widget-dx-weather.png)
 
----
+***
 
 ## Tracking
 
@@ -117,7 +117,7 @@ To add a widget to a pane, click the **top strip** of the pane to open the widge
 
 ![Asteroid widget](images/widget-asteroids.png)
 
----
+***
 
 ## Info / Utilities
 
@@ -139,7 +139,7 @@ To add a widget to a pane, click the **top strip** of the pane to open the widge
 
 ![Sys Info widget](images/widget-sys-info.png)
 
----
+***
 
 ## Contests
 

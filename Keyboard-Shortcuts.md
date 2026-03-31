@@ -2,7 +2,7 @@
 
 HamClock-Next uses minimal keyboard shortcuts at the global level. Most interaction is mouse/touch-based.
 
----
+***
 
 ## Global Shortcuts
 
@@ -13,32 +13,35 @@ HamClock-Next uses minimal keyboard shortcuts at the global level. Most interact
 | `F11` | Toggle **fullscreen mode**. |
 | `Ctrl+Q` | Quit HamClock-Next (native builds). |
 
-Closing the window (SDL_QUIT / OS close button) also exits cleanly.
+Closing the window (SDL\_QUIT / OS close button) also exits cleanly.
 
----
+***
 
 ## K Key — Interactive Region Highlight Mode
 
 Pressing **K** with no modal open toggles highlight mode.
 
 ![K key highlight mode](images/key-highlight-mode.png)
+
 <!-- TODO: screenshot needed -->
 
 When active:
-- Every interactive region on screen is outlined in **cyan**
-- Each box displays a **tooltip label** identifying what it is (e.g., "Open Setup", "Next Widget", "DX Cluster Toggle")
-- Press **K** again to dismiss
+
+*   Every interactive region on screen is outlined in **cyan**
+*   Each box displays a **tooltip label** identifying what it is (e.g., "Open Setup", "Next Widget", "DX Cluster Toggle")
+*   Press **K** again to dismiss
 
 This mode is especially useful for:
-- Discovering hidden controls on unfamiliar widgets
-- Orientation when first setting up the dashboard
-- Debugging widget action coverage (developer use)
+
+*   Discovering hidden controls on unfamiliar widgets
+*   Orientation when first setting up the dashboard
+*   Debugging widget action coverage (developer use)
 
 ### Coverage Note
 
 Not all widgets currently return full action lists — some show empty or partial tooltips in K mode. Improving tooltip coverage is an ongoing effort. See the stretch goal in the project roadmap.
 
----
+***
 
 ## In-Dialog Keyboard Input
 
@@ -54,12 +57,13 @@ Within modals and setup screens, standard text-editing keys apply:
 | `Home` / `End` | Jump to start/end of field |
 
 These apply inside:
-- Setup screen (callsign, grid, lat/lon fields)
-- DX Cluster Setup (host, port, login)
-- Preset name entry
-- Countdown label / target time
 
----
+*   Setup screen (callsign, grid, lat/lon fields)
+*   DX Cluster Setup (host, port, login)
+*   Preset name entry
+*   Countdown label / target time
+
+***
 
 ## Mouse / Touch Controls
 

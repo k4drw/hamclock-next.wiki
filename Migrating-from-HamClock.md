@@ -2,7 +2,7 @@
 
 This page is for users of **Elwood Downey's original HamClock** (WB0OEW) who are switching to HamClock-Next. It documents what changed, what stayed the same, and where to find familiar features.
 
----
+***
 
 ## In Memoriam
 
@@ -12,17 +12,17 @@ Elwood created HamClock and maintained it for many years as a labor of love for 
 
 73 de K4DRW
 
----
+***
 
 ## What Stayed the Same
 
-- **Same core purpose** — amateur radio dashboard with space weather, DX cluster, propagation maps, and astronomical data
-- **Same data sources** — NOAA SWPC, PSK Reporter, DX cluster telnet, POTA/SOTA, DXpeditions from ng3k.com
-- **Same map concept** — Mercator and Azimuthal (great circle) projections, gray line, propagation overlays
-- **Same widgets (mostly)** — Solar, DX Cluster, Band Conditions, Moon, Aurora, DRAP, SDO, and many more are present
-- **K key** — interactive element discovery with cyan highlights and tooltips (same behavior, expanded coverage)
+*   **Same core purpose** — amateur radio dashboard with space weather, DX cluster, propagation maps, and astronomical data
+*   **Same data sources** — NOAA SWPC, PSK Reporter, DX cluster telnet, POTA/SOTA, DXpeditions from ng3k.com
+*   **Same map concept** — Mercator and Azimuthal (great circle) projections, gray line, propagation overlays
+*   **Same widgets (mostly)** — Solar, DX Cluster, Band Conditions, Moon, Aurora, DRAP, SDO, and many more are present
+*   **K key** — interactive element discovery with cyan highlights and tooltips (same behavior, expanded coverage)
 
----
+***
 
 ## What Changed
 
@@ -30,25 +30,25 @@ Elwood created HamClock and maintained it for many years as a labor of love for 
 
 The original HamClock was built on a custom framebuffer/X11 rendering stack. HamClock-Next uses **SDL2**, which enables:
 
-- **Browser support via WebAssembly** — run in any modern browser, no installation
-- **Native windows on Linux, macOS, and Windows** with proper window management
-- Hardware-accelerated rendering on supported systems
+*   **Browser support via WebAssembly** — run in any modern browser, no installation
+*   **Native windows on Linux, macOS, and Windows** with proper window management
+*   Hardware-accelerated rendering on supported systems
 
 If you ran the original HamClock in framebuffer mode on a Raspberry Pi, HamClock-Next works the same way — SDL2 can target the framebuffer directly.
 
----
+***
 
 ### Pane Rotation — Manual Cycling, Configurable Interval, and Presets
 
 The original HamClock already supported multiple widgets per pane with auto-rotation (one instance of each widget across all panes). HamClock-Next extends this with:
 
-- **Manual cycling** — left/right arrows on each pane let you step through its widget list immediately; no need to wait for the timer
-- **Configurable rotation interval** — the dwell time is now user-settable (default 30 seconds); the original used a fixed interval
-- **Sync rotation** — all panes can advance simultaneously as a coordinated "page turn"
-- **Presets (widget/map groups)** — save a named snapshot of all six pane rotations plus map overlays and propagation settings; recall with one click (★ button)
-- **Side panel mode** — the right column can be switched to a full-height DX Cluster, On The Air, or Live Spots panel
+*   **Manual cycling** — left/right arrows on each pane let you step through its widget list immediately; no need to wait for the timer
+*   **Configurable rotation interval** — the dwell time is now user-settable (default 30 seconds); the original used a fixed interval
+*   **Sync rotation** — all panes can advance simultaneously as a coordinated "page turn"
+*   **Presets (widget/map groups)** — save a named snapshot of all six pane rotations plus map overlays and propagation settings; recall with one click (★ button)
+*   **Side panel mode** — the right column can be switched to a full-height DX Cluster, On The Air, or Live Spots panel
 
----
+***
 
 ### Configuration: JSON (not binary / EEPROM)
 
@@ -56,7 +56,7 @@ The original HamClock stored configuration in a binary format or EEPROM (on embe
 
 You can edit it with any text editor, copy it between machines, and version-control it with git.
 
----
+***
 
 ### New Widgets Not in Original HamClock
 
@@ -71,13 +71,13 @@ You can edit it with any text editor, copy it between machines, and version-cont
 | **Sys Info**    | System CPU, memory, network, uptime           |
 | **Solar Storm** | Geomagnetic storm watch/warning/alert         |
 
----
+***
 
 ### Live Spots — In-Widget Band Selection
 
 The original HamClock supported RBN, PSK Reporter, and WSPR as Live Spots sources, and offered band filtering — but both were accessed through a separate widget config menu (Ok/Cancel dialog). In HamClock-Next, **bands are toggled by clicking them directly in the widget**; no config menu needed. Source selection is also surfaced inline rather than requiring a separate dialog.
 
----
+***
 
 ### Presets System
 
@@ -85,13 +85,13 @@ The **★ (star) button** in the Time Panel opens the new Presets modal. Save a 
 
 This replaces the need to manually reconfigure everything when switching between operating modes (e.g., contest vs. casual DX).
 
----
+***
 
 ### On The Air — All / POTA / SOTA Filter
 
 The original On The Air widget showed all POTA and SOTA activations together with no way to separate them. HamClock-Next adds a **filter chip** at the top of the widget to show All activations, POTA only, or SOTA only. The active filter is persisted in configuration (`ontaFilter`).
 
----
+***
 
 ## Feature Mapping: Original → Next
 
@@ -106,26 +106,26 @@ The original On The Air widget showed all POTA and SOTA activations together wit
 | K key highlight                          | K key highlight (same, improved coverage)                               |
 | No presets                               | Presets modal (★ button) — widget + map groups                          |
 
----
+***
 
 ## What Is Not Yet in HamClock-Next
 
 HamClock-Next is a work in progress. Some original HamClock features may not yet be implemented or may have reduced functionality:
 
-- **Repeater directory** — requires a RepeaterBook API key; fetch is disabled until configured
-- **Winlink gateway listing** — requires Winlink API access; disabled until configured
-- Some widget tooltip coverage in K mode is incomplete (stretch goal)
+*   **Repeater directory** — requires a RepeaterBook API key; fetch is disabled until configured
+*   **Winlink gateway listing** — requires Winlink API access; disabled until configured
+*   Some widget tooltip coverage in K mode is incomplete (stretch goal)
 
 If you find a feature gap, please open an issue on the project repository.
 
----
+***
 
 ## Migration Steps
 
-1. Install and build HamClock-Next (see [Getting Started](Getting-Started.md))
-2. On first launch, enter your callsign, grid, and location in the Setup screen
-3. Open each pane's widget picker (click top strip of pane) and add your preferred widgets
-4. Configure DX cluster in Setup → DX Cluster tab
-5. Set up propagation overlay and band/mode/power to match your operating style
-6. Save your configuration as a Preset (★ button) so you can recall it later
-7. Optionally configure QRZ credentials for callbook lookups
+1.  Install and build HamClock-Next (see [Getting Started](Getting-Started))
+2.  On first launch, enter your callsign, grid, and location in the Setup screen
+3.  Open each pane's widget picker (click top strip of pane) and add your preferred widgets
+4.  Configure DX cluster in Setup → DX Cluster tab
+5.  Set up propagation overlay and band/mode/power to match your operating style
+6.  Save your configuration as a Preset (★ button) so you can recall it later
+7.  Optionally configure QRZ credentials for callbook lookups

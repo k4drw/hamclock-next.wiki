@@ -4,7 +4,7 @@ HamClock-Next fetches data from a variety of public APIs and services. This page
 
 All network requests are made by the HamClock-Next process itself. In browser (WASM) builds, requests are routed through a configured CORS proxy (`corsProxyUrl`).
 
----
+***
 
 ## Space Weather (NOAA SWPC)
 
@@ -23,7 +23,7 @@ All network requests are made by the HamClock-Next process itself. In browser (W
 | GOES X-Ray (6-hour) | `https://services.swpc.noaa.gov/json/goes/primary/xrays-6-hour.json` | 1 min | Solar |
 | GOES Proton Flux (6-hour) | `https://services.swpc.noaa.gov/json/goes/primary/integral-protons-6-hour.json` | 5 min | Solar |
 
----
+***
 
 ## Solar Imagery (NASA SDO)
 
@@ -32,7 +32,7 @@ All network requests are made by the HamClock-Next process itself. In browser (W
 | SDO AIA Images | `https://sdo.gsfc.nasa.gov/assets/img/latest/latest_256_{wavelength}.jpg` | 15 min | SDO |
 | SDO AIA Movie | `https://sdo.gsfc.nasa.gov/assets/img/latest/` | On demand | SDO (movie mode) |
 
----
+***
 
 ## Propagation
 
@@ -43,7 +43,7 @@ All network requests are made by the HamClock-Next process itself. In browser (W
 | DX Cluster (telnet) | Configured host:port | Real-time | DX Cluster |
 | WSJT-X UDP feed | UDP port 2237 (configurable) | Real-time | DX Cluster (WSJT-X mode) |
 
----
+***
 
 ## Callbook
 
@@ -53,7 +53,7 @@ All network requests are made by the HamClock-Next process itself. In browser (W
 | HamDB (free) | `http://api.hamdb.org/{callsign}/json/hamclock-next` | On demand | Callbook widget |
 | QRZ (subscription) | QRZ XML API | On demand | Callbook widget |
 
----
+***
 
 ## DX / Awards
 
@@ -64,7 +64,7 @@ All network requests are made by the HamClock-Next process itself. In browser (W
 | SOTA activations | SOTA API | 15 min | On The Air |
 | Contest calendar | Contest API | Daily | Contests |
 
----
+***
 
 ## Weather
 
@@ -75,7 +75,7 @@ All network requests are made by the HamClock-Next process itself. In browser (W
 | Cloud cover overlay | NOAA NOMADS GFS GRIB2 (TCDC) | 6 hours | Map weather overlay |
 | Hurricane tracks | NHC / NOAA | 6 hours | Hurricane widget |
 
----
+***
 
 ## Astronomy & Tracking
 
@@ -85,7 +85,7 @@ All network requests are made by the HamClock-Next process itself. In browser (W
 | Satellite TLE data | Celestrak / Space-Track | 1–7 days | Satellite tracking, Gimbal |
 | Moon position | Calculated internally (no network) | — | Moon widget, EME Tool |
 
----
+***
 
 ## Ionosphere / HF
 
@@ -94,24 +94,25 @@ All network requests are made by the HamClock-Next process itself. In browser (W
 | Ionosonde data | Remote ionosonde network | 15 min | Ionosonde widget |
 | VOACAP predictions | VOACAP online API or local engine | On demand | VOACAP map overlays |
 
----
+***
 
 ## Network Requirements Summary
 
 HamClock-Next works best with a broadband internet connection. Most data sources update every 5–30 minutes; a connection faster than 1 Mbps is sufficient.
 
 In **offline mode** (no internet), HamClock-Next continues to display:
-- The world map (stored locally)
-- Moon phase and astronomical calculations (computed locally)
-- Local clock and DE information
-- Any data already cached from the last successful fetch
+
+*   The world map (stored locally)
+*   Moon phase and astronomical calculations (computed locally)
+*   Local clock and DE information
+*   Any data already cached from the last successful fetch
 
 All other widgets show a "No data" state until connectivity is restored.
 
----
+***
 
 ## Privacy Notes
 
-- HamClock-Next sends your callsign to callbook APIs (Callook, HamDB, QRZ) only when a callsign lookup is triggered.
-- Your location (lat/lon) is sent to weather APIs to retrieve local conditions.
-- No telemetry or usage data is collected by HamClock-Next itself.
+*   HamClock-Next sends your callsign to callbook APIs (Callook, HamDB, QRZ) only when a callsign lookup is triggered.
+*   Your location (lat/lon) is sent to weather APIs to retrieve local conditions.
+*   No telemetry or usage data is collected by HamClock-Next itself.

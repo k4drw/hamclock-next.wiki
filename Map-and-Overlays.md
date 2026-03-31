@@ -4,7 +4,7 @@ The large center area of HamClock-Next displays an interactive world map with co
 
 ![Map View Options](images/map_looks/robinson_clouds_dark.png)
 
----
+***
 
 ## Map Projections
 
@@ -32,11 +32,11 @@ A cylindrical projection that preserves angles and shapes locally. Useful for na
 
 Displays two side-by-side azimuthal equidistant circles: the left centered on DE and the right centered on the antipodal point. Together they show the complete globe \u2014 every location on Earth appears in one of the two circles with no clipping. Great-circle paths remain straight within each hemisphere.
 
----
+***
 
 ## Map Styles
 
-The base map tile style can be changed in [Setup & Configuration](Configuration.md):
+The base map tile style can be changed in [Setup & Configuration](Configuration):
 
 | Style       | Description                                   |
 | ----------- | --------------------------------------------- |
@@ -44,13 +44,13 @@ The base map tile style can be changed in [Setup & Configuration](Configuration.
 | `terrain`   | Topographic terrain shading                   |
 | `countries` | Political country boundaries with fill colors |
 
----
+***
 
 ## Night Shadow (Gray Line)
 
 The night/day terminator (gray line) is always shown on the map, shading the nightside of Earth. This is computed from the current UTC time and astronomical formulas.
 
----
+***
 
 ## Grid Lines
 
@@ -61,7 +61,7 @@ Two grid line types are available (toggle in Configuration):
 | `latlon`     | Standard latitude/longitude lines |
 | `maidenhead` | Maidenhead grid square boundaries |
 
----
+***
 
 ## Propagation Overlays
 
@@ -83,11 +83,12 @@ Select the active overlay and configure band/mode/power from the Configuration s
 ![MUF propagation overlay](images/map_looks/robinson_muf_dark.png)
 
 ![VOACAP overlay](images/map_looks/robinson_clouds_dark.png)
+
 <!-- TODO: screenshot needed -->
 
 ### Propagation Settings
 
-Configure these fields in [Setup & Configuration](Configuration.md):
+Configure these fields in [Setup & Configuration](Configuration):
 
 | Field          | Description                                       |
 | -------------- | ------------------------------------------------- |
@@ -96,7 +97,7 @@ Configure these fields in [Setup & Configuration](Configuration.md):
 | `propPower`    | Transmitter power in watts                        |
 | `mufRtOpacity` | Opacity of the MUF real-time overlay (0\u2013100) |
 
----
+***
 
 ## Weather Overlays
 
@@ -105,34 +106,35 @@ Weather overlays can be displayed independently of propagation overlays.
 | Overlay          | Description                                                                                                                                                                                                                                                                              |
 | ---------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **None**         | No weather overlay                                                                                                                                                                                                                                                                       |
-| **Clouds (GFS)** | High-fidelity layered cloud system from NOAA GFS model (GRIB2, 0.25\u00b0 / 1440x721). Blends Low, Middle, and High altitude data with transparency tuning for realistic depth. Features \"Seam Stitching\" to ensure gap-free viewing at the Date Line antimeridian in all projections. |
+| **Clouds (GFS)** | High-fidelity layered cloud system from NOAA GFS model (GRIB2, 0.25\u00b0 / 1440x721). Blends Low, Middle, and High altitude data with transparency tuning for realistic depth. Features "Seam Stitching" to ensure gap-free viewing at the Date Line antimeridian in all projections. |
 | **WX/Pressure**  | Surface pressure / weather map contours                                                                                                                                                                                                                                                  |
 
 ![Cloud cover overlay](images/map_looks/robinson_clouds_dark.png)
 
----
+***
 
 ## Beacon Markers
 
-When enabled (`showBeacons: true`), the NCDXF/IBP international beacon network transmitter sites are shown as markers on the map. The currently transmitting beacon is highlighted.
+When the NCDXF widget is active in any pane, the NCDXF/IBP international beacon network transmitter sites are shown as triangle markers on the map. The currently transmitting beacon is highlighted in bright yellow, while idle beacons are shown in dim gray.
 
----
+***
 
 ## Satellite Ground Tracks
 
 When a satellite is selected and tracking is enabled (`showSatTrack: true`), the satellite's ground track is drawn on the map as an arc showing the upcoming orbital path.
 
----
+***
 
 ## Night Lights
 
 When `mapNightLights` is enabled (default: on), the nightside of the map shows city light imagery from NASA's night lights dataset, overlaid with the night shadow.
 
----
+***
 
 ## Theme Gallery
 
 <!-- BEGIN THEME GALLERY -->
+
 | | |
 |---|---|
 | **Amber**<br>![amber](images/themes/amber.png) | **Dark**<br>![dark](images/themes/dark.png) |

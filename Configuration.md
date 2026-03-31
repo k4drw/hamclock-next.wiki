@@ -6,7 +6,7 @@ To access the Setup screen, click the **gear icon (⚙)** in the Time Panel.
 
 ![Setup modal](images/map_looks/robinson_clouds_dark.png)
 
----
+***
 
 ## Identity
 
@@ -19,7 +19,7 @@ To access the Setup screen, click the **gear icon (⚙)** in the Time Panel.
 
 If `lat`/`lon` are omitted, they are derived from the center of your grid square.
 
----
+***
 
 ## Appearance & Map
 
@@ -40,7 +40,7 @@ If `lat`/`lon` are omitted, they are derived from the center of your grid square
 | `mapZoom`            | number | `1.0`               | Map zoom level (1.0 = full world)                           |
 | `displayPowerMethod` | string | `"auto"`            | Method to control display (`auto`, `vcgencmd`, `bl_power`)  |
 
----
+***
 
 ## Propagation Overlays
 
@@ -53,7 +53,7 @@ If `lat`/`lon` are omitted, they are derived from the center of your grid square
 | `propPower`      | integer | `100`    | Power in watts for propagation modeling                                                                               |
 | `mufRtOpacity`   | integer | `40`     | Opacity of MUF real-time overlay (0–100)                                                                              |
 
----
+***
 
 ## Pane Rotation
 
@@ -68,7 +68,7 @@ If `lat`/`lon` are omitted, they are derived from the center of your grid square
 | `rotationIntervalS` | integer | `30`                  | Seconds each widget is displayed before rotating |
 | `syncRotation`      | bool    | `false`               | Advance all panes simultaneously                 |
 
----
+***
 
 ## Panel Mode
 
@@ -78,7 +78,7 @@ If `lat`/`lon` are omitted, they are derived from the center of your grid square
 | `selectedSatellite`   | string | `""`    | Name of the satellite to track in sat mode      |
 | `customSatelliteSCCs` | array  | `[]`    | Custom NORAD/SCC numbers for satellite tracking |
 
----
+***
 
 ## DX Cluster
 
@@ -91,7 +91,7 @@ If `lat`/`lon` are omitted, they are derived from the center of your grid square
 | `dxClusterUseWSJTX` | bool    | `false`       | Use WSJT-X UDP feed instead of telnet                  |
 | `wsjtxPort`         | integer | `2237`        | UDP port for WSJT-X feed                               |
 
----
+***
 
 ## Live Spots
 
@@ -106,7 +106,7 @@ If `lat`/`lon` are omitted, they are derived from the center of your grid square
 | `rbnHost`          | string  | `"telnet.reversebeacon.net"` | RBN telnet host                            |
 | `rbnPort`          | integer | `7000`                       | RBN telnet port                            |
 
----
+***
 
 ## SDO Widget
 
@@ -117,7 +117,7 @@ If `lat`/`lon` are omitted, they are derived from the center of your grid square
 | `sdoPfss`       | bool   | `false`  | Overlay solar magnetic field lines (PFSS) on supported wavelengths                                  |
 | `sdoShowMovie`  | bool   | `false`  | Show SDO image as a time-lapse movie loop (currently inactive)                                      |
 
----
+***
 
 ## Rotator (Hamlib)
 
@@ -127,7 +127,7 @@ If `lat`/`lon` are omitted, they are derived from the center of your grid square
 | `rotatorPort`      | integer | `4533`  | Port for `rotctld`                               |
 | `rotatorAutoTrack` | bool    | `false` | Automatically point antenna to DX target bearing |
 
----
+***
 
 ## Rig (Hamlib)
 
@@ -137,7 +137,7 @@ If `lat`/`lon` are omitted, they are derived from the center of your grid square
 | `rigPort`     | integer | `4532`  | Port for `rigctld`                                     |
 | `rigAutoTune` | bool    | `true`  | Automatically set rig frequency to match selected band |
 
----
+***
 
 ## QRZ Callbook
 
@@ -146,7 +146,7 @@ If `lat`/`lon` are omitted, they are derived from the center of your grid square
 | `qrzUsername` | string | `""`    | QRZ.com username |
 | `qrzPassword` | string | `""`    | QRZ.com password |
 
----
+***
 
 ## Brightness Schedule
 
@@ -160,7 +160,7 @@ If `lat`/`lon` are omitted, they are derived from the center of your grid square
 | `brightMinute`       | integer | `0`     | Minute to restore                                      |
 | `idleMinutes`        | integer | `0`     | Minutes of inactivity before screen blank (0=disabled) |
 
----
+***
 
 ## Alarms
 
@@ -173,7 +173,7 @@ If `lat`/`lon` are omitted, they are derived from the center of your grid square
 | `onceAlarmArmed` | bool    | `false` | Enable one-time alarm                       |
 | `onceAlarmTime`  | string  | `""`    | One-time alarm date (ISO: YYYY-MM-DDTHH:MM) |
 
----
+***
 
 ## Aux Clock
 
@@ -184,7 +184,7 @@ If `lat`/`lon` are omitted, they are derived from the center of your grid square
 
 **API control**: `GET /set_config?aux_tz_offset=-5&aux_tz_label=EST`
 
----
+***
 
 ## Countdown / Reminder
 
@@ -196,7 +196,7 @@ If `lat`/`lon` are omitted, they are derived from the center of your grid square
 | `callsignFrn`    | string | `""`    | FCC FRN for license lookup                |
 | `reminders`      | array  | `[]`    | List of reminder entries (date + message) |
 
----
+***
 
 ## Watchlist
 
@@ -204,7 +204,7 @@ If `lat`/`lon` are omitted, they are derived from the center of your grid square
 | ----------- | ----- | ------- | ----------------------------------------------------- |
 | `watchlist` | array | `[]`    | List of callsigns to monitor in the DX cluster stream |
 
----
+***
 
 ## On The Air (POTA/SOTA)
 
@@ -212,7 +212,7 @@ If `lat`/`lon` are omitted, they are derived from the center of your grid square
 | ------------ | ------ | ------- | -------------------------------------------- |
 | `ontaFilter` | string | `"all"` | Filter activations: `all`, `pota`, or `sota` |
 
----
+***
 
 ## Hub Mode (Local Data Server)
 
@@ -222,7 +222,7 @@ If `lat`/`lon` are omitted, they are derived from the center of your grid square
 | `hubIp`   | string  | `""`    | Hub server IP address (client mode)               |
 | `hubPort` | integer | `8080`  | Hub server port                                   |
 
----
+***
 
 ## Network (WASM / Browser)
 
@@ -230,7 +230,7 @@ If `lat`/`lon` are omitted, they are derived from the center of your grid square
 | -------------- | ------ | ----------- | ------------------------------------------------------------ |
 | `corsProxyUrl` | string | `"/proxy/"` | CORS proxy URL prefix for browser builds (usually `/proxy/`) |
 
----
+***
 
 ## Misc
 

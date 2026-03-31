@@ -2,16 +2,17 @@
 
 Presets let you save a complete dashboard configuration and recall it instantly with a single click. Use presets to switch between operating modes — for example, a "Contest" preset with different overlays and widget rotations versus an "Evening DX" preset.
 
----
+***
 
 ## Opening the Presets Modal
 
 Click the **star icon (★)** in the Time Panel (top-left corner of the screen) to open the Presets modal.
 
 ![Presets modal](images/timepanel-presets-modal.png)
+
 <!-- TODO: screenshot needed -->
 
----
+***
 
 ## What a Preset Saves
 
@@ -33,40 +34,40 @@ Each preset captures a complete snapshot of the visual configuration:
 
 Presets do **not** save identity fields (callsign, grid, lat/lon) or service credentials.
 
----
+***
 
 ## Saving a Preset
 
-1. Configure the dashboard as desired (choose widgets, overlays, map style)
-2. Click **★** to open Presets modal
-3. Click **Save Current**
-4. Enter a name for the preset (e.g., `Contest`, `Evening DX`, `Morning Check`)
-5. Click **OK**
+1.  Configure the dashboard as desired (choose widgets, overlays, map style)
+2.  Click **★** to open Presets modal
+3.  Click **Save Current**
+4.  Enter a name for the preset (e.g., `Contest`, `Evening DX`, `Morning Check`)
+5.  Click **OK**
 
 The preset appears in the list and is immediately available for recall.
 
----
+***
 
 ## Applying a Preset
 
-1. Click **★** to open Presets modal
-2. Scroll to find the desired preset
-3. Click the preset row to select it
-4. Click **Apply**
+1.  Click **★** to open Presets modal
+2.  Scroll to find the desired preset
+3.  Click the preset row to select it
+4.  Click **Apply**
 
 HamClock-Next immediately switches all panes, overlays, and map settings to match the preset.
 
----
+***
 
 ## Deleting a Preset
 
-1. Click **★** to open Presets modal
-2. Select the preset to delete
-3. Click **Delete**
+1.  Click **★** to open Presets modal
+2.  Select the preset to delete
+3.  Click **Delete**
 
 The preset is removed immediately. This action cannot be undone.
 
----
+***
 
 ## Presets in Configuration
 
