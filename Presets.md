@@ -10,8 +10,6 @@ Click the **star icon (★)** in the Time Panel (top-left corner of the screen) 
 
 ![Presets modal](images/timepanel-presets-modal.png)
 
-<!-- TODO: screenshot needed -->
-
 ***
 
 ## What a Preset Saves
