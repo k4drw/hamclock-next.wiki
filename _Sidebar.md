@@ -2,11 +2,13 @@
 
 *   [Home](Home)
 *   [Getting Started](Getting-Started)
+*   [Building from Source](Building-from-Source)
 
 ## Using HamClock-Next
 
 *   [Screen Layout](Layout)
 *   [Widgets Reference](Widgets)
+*   [Widget Setup Guide](Widget-Setup)
 *   [Widget Gallery](Widget-Gallery)
 *   [Map & Overlays](Map-and-Overlays)
 *   [Pane Customization](Pane-Customization)
