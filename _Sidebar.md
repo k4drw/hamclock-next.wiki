@@ -3,6 +3,7 @@
 *   [Home](Home)
 *   [Getting Started](Getting-Started)
 *   [Building from Source](Building-from-Source)
+*   [Raspberry Pi Setup Guide](Raspberry-Pi-Guide)
 
 ## Using HamClock-Next
 
@@ -20,6 +21,12 @@
 *   [REST API](REST-API)
 *   [Data Sources & Network](Data-Sources)
 *   [Keyboard Shortcuts](Keyboard-Shortcuts)
+*   [Glossary](Glossary)
+*   [Troubleshooting & FAQ](Troubleshooting-and-FAQ)
+
+## Development
+
+*   [Developer Guide & MCP](Developer-Guide)
 
 ## Migration
 

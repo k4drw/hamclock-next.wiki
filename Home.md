@@ -1,8 +1,8 @@
 # HamClock-Next
 
-HamClock-Next is an open-source amateur radio dashboard that displays real-time space weather, propagation data, DX cluster spots, maps, and dozens of other widgets useful to the ham radio operator.
+HamClock-Next is an amateur radio dashboard that puts space weather, propagation, [DX spots](Glossary#dx--dx-cluster--spot), maps, and useful operating tools on one screen.
 
-It is a community continuation of the original HamClock created by Elwood Downey, WB0OEW (Silent Key, 29 January 2026), modernized with a SDL2-based rendering engine, a six-pane rotatable widget layout, and full browser support via WebAssembly.
+It continues the original HamClock by Elwood Downey, WB0OEW (Silent Key, 29 January 2026), and adds browser support, a modern display engine, and a flexible six-pane layout.
 
 ![Full dashboard overview](images/map_looks/robinson_clouds_dark.png)
 
@@ -10,32 +10,33 @@ It is a community continuation of the original HamClock created by Elwood Downey
 
 ## Key Features
 
-*   **45 widgets** covering space weather, propagation, DX spots, maps, weather, tracking, and utilities
-*   **Six rotatable panes** — each pane cycles through any list of widgets on a configurable interval
-*   **Map overlays** — MUF, VOACAP, cloud cover, aurora, and more drawn live on the world map
-*   **Presets** — save and recall complete dashboard configurations with one click
-*   **Runs everywhere** — native Linux/macOS/Windows framebuffer and browser (WASM) builds
-*   **K key** — highlight every interactive region on screen with a tooltip
+*   **64 widgets** for space weather, propagation, DX spots, weather, tracking, clocks, and utilities
+*   **Six rotatable panes** that can each show one widget or cycle through several
+*   **Map overlays** for MUF, VOACAP, cloud cover, aurora, and more
+*   **Presets** to save and restore a complete screen setup
+*   **Runs on Linux, macOS, Windows, and in a browser**
+*   **K key** to highlight clickable areas
+*   **? key** for built-in help
 
 ***
 
 ## Quick Links
 
-*   [Getting Started](Getting-Started) — build, install, first launch
-*   [Screen Layout](Layout) — what each region of the screen does
-*   [Widgets Reference](Widgets) — all 45 widgets described
-*   [Map & Overlays](Map-and-Overlays) — map projections and overlay layers
-*   [Pane Customization](Pane-Customization) — configure pane widget rotations
-*   [Configuration Presets](Presets) — save and recall configurations
-*   [Setup & Configuration](Configuration) — all settings fields
-*   [Data Sources & Network](Data-Sources) — what HamClock-Next fetches and from where
-*   [Keyboard Shortcuts](Keyboard-Shortcuts) — K, Ctrl+Q, and in-dialog shortcuts
-*   [Migrating from Original HamClock](Migrating-from-HamClock) — what changed
+*   [Getting Started](Getting-Started) - install and first launch
+*   [Screen Layout](Layout) - what each part of the screen does
+*   [Widgets Reference](Widgets) - all widgets described
+*   [Map & Overlays](Map-and-Overlays) - map projections and overlay layers
+*   [Pane Customization](Pane-Customization) - choose what each pane shows
+*   [Configuration Presets](Presets) - save and recall layouts
+*   [Setup & Configuration](Configuration) - all settings fields
+*   [Data Sources & Network](Data-Sources) - where data comes from
+*   [Keyboard Shortcuts](Keyboard-Shortcuts) - keyboard and mouse controls
+*   [Migrating from Original HamClock](Migrating-from-HamClock) - what changed
 
 ***
 
 ## In Memoriam
 
-HamClock-Next carries forward the work of **Elwood Downey, WB0OEW**, the original author of HamClock, who became a Silent Key on 29 January 2026. His tireless contribution to the amateur radio community lives on in every running instance.
+HamClock-Next carries forward the work of **Elwood Downey, WB0OEW**, the original author of HamClock, who became a Silent Key on 29 January 2026. His contribution to the amateur radio community lives on in every running instance.
 
 73 de K4DRW
